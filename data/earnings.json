@@ -977,7 +977,7 @@
    "time": "pre",
    "capB": 261,
    "epsForecast": 2.94,
-   "eps": null,
+   "eps": 2.76,
    "surprise": null
   },
   {
@@ -987,7 +987,7 @@
    "time": "pre",
    "capB": 192,
    "epsForecast": 1.76,
-   "eps": null,
+   "eps": 1.57,
    "surprise": null
   }
  ],
@@ -1111,6 +1111,18 @@
    "time": "pre",
    "capB": 863,
    "epsForecast": 5.94,
+   "eps": null,
+   "surprise": null
+  }
+ ],
+ "2027-01-15": [
+  {
+   "symbol": "BAC",
+   "name": "뱅크오브아메리카",
+   "what": "은행",
+   "time": "pre",
+   "capB": 335,
+   "epsForecast": 1.13,
    "eps": null,
    "surprise": null
   }
