@@ -917,7 +917,7 @@
    "name": "크라우드스트라이크",
    "what": "사이버보안",
    "time": "unknown",
-   "capB": 247,
+   "capB": 280,
    "epsForecast": 0.0,
    "eps": 0.05,
    "surprise": null
@@ -929,7 +929,7 @@
    "name": "델",
    "what": "PC·서버",
    "time": "unknown",
-   "capB": 227,
+   "capB": 239,
    "epsForecast": 6.55,
    "eps": 9.16,
    "surprise": 39.85
@@ -939,7 +939,7 @@
    "name": "아날로그 디바이스",
    "what": "아날로그 반도체",
    "time": "unknown",
-   "capB": 170,
+   "capB": 177,
    "epsForecast": 3.89,
    "eps": 4.06,
    "surprise": 4.37
@@ -951,7 +951,7 @@
    "name": "디어",
    "what": "농기계",
    "time": "unknown",
-   "capB": 174,
+   "capB": 180,
    "epsForecast": 4.07,
    "eps": 3.89,
    "surprise": -4.42
@@ -963,7 +963,7 @@
    "name": "세일즈포스",
    "what": "기업용 소프트웨어",
    "time": "unknown",
-   "capB": 158,
+   "capB": 151,
    "epsForecast": 2.41,
    "eps": 3.08,
    "surprise": 27.8
@@ -974,21 +974,21 @@
    "symbol": "RY",
    "name": "캐나다왕립은행",
    "what": "은행",
-   "time": "pre",
-   "capB": 261,
+   "time": "unknown",
+   "capB": 259,
    "epsForecast": 2.94,
-   "eps": 2.76,
-   "surprise": null
+   "eps": 2.95,
+   "surprise": 0.34
   },
   {
    "symbol": "TD",
    "name": "TD은행",
    "what": "캐나다 은행",
-   "time": "pre",
-   "capB": 192,
+   "time": "unknown",
+   "capB": 184,
    "epsForecast": 1.76,
-   "eps": 1.57,
-   "surprise": null
+   "eps": 1.74,
+   "surprise": -1.14
   }
  ],
  "2026-12-08": [
@@ -997,7 +997,7 @@
    "name": "BHP",
    "what": "광산",
    "time": "unknown",
-   "capB": 189,
+   "capB": 192,
    "epsForecast": null,
    "eps": null,
    "surprise": null
@@ -1009,7 +1009,7 @@
    "name": "브로드컴",
    "what": "통신·AI 반도체",
    "time": "after",
-   "capB": 1625,
+   "capB": 1643,
    "epsForecast": 3.45,
    "eps": null,
    "surprise": null
@@ -1019,7 +1019,7 @@
    "name": "어도비",
    "what": "포토샵·디자인 SW",
    "time": "after",
-   "capB": 87,
+   "capB": 85,
    "epsForecast": 5.11,
    "eps": null,
    "surprise": null
@@ -1031,8 +1031,8 @@
    "name": "코스트코",
    "what": "창고형 할인점",
    "time": "after",
-   "capB": 483,
-   "epsForecast": 4.89,
+   "capB": 485,
+   "epsForecast": 4.88,
    "eps": null,
    "surprise": null
   }
@@ -1043,7 +1043,7 @@
    "name": "오라클",
    "what": "데이터베이스·클라우드",
    "time": "after",
-   "capB": 324,
+   "capB": 326,
    "epsForecast": 1.56,
    "eps": null,
    "surprise": null
@@ -1055,7 +1055,7 @@
    "name": "마이크론",
    "what": "메모리 반도체",
    "time": "after",
-   "capB": 815,
+   "capB": 862,
    "epsForecast": 37.95,
    "eps": null,
    "surprise": null
@@ -1065,7 +1065,7 @@
    "name": "나이키",
    "what": "스포츠용품",
    "time": "after",
-   "capB": 53,
+   "capB": 54,
    "epsForecast": 0.34,
    "eps": null,
    "surprise": null
@@ -1075,7 +1075,7 @@
    "name": "Accenture",
    "what": null,
    "time": "pre",
-   "capB": 157,
+   "capB": 167,
    "epsForecast": 3.9,
    "eps": null,
    "surprise": null
@@ -1087,7 +1087,7 @@
    "name": "웰스파고",
    "what": "은행",
    "time": "unknown",
-   "capB": 246,
+   "capB": 243,
    "epsForecast": 1.88,
    "eps": null,
    "surprise": null
@@ -1097,7 +1097,7 @@
    "name": "씨티그룹",
    "what": "은행",
    "time": "unknown",
-   "capB": 197,
+   "capB": 195,
    "epsForecast": 2.39,
    "eps": null,
    "surprise": null
@@ -1109,7 +1109,7 @@
    "name": "JP모건",
    "what": "미국 최대 은행",
    "time": "pre",
-   "capB": 863,
+   "capB": 852,
    "epsForecast": 5.94,
    "eps": null,
    "surprise": null
@@ -1121,7 +1121,7 @@
    "name": "뱅크오브아메리카",
    "what": "은행",
    "time": "pre",
-   "capB": 335,
+   "capB": 328,
    "epsForecast": 1.13,
    "eps": null,
    "surprise": null
