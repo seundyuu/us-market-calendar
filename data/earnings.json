@@ -951,7 +951,7 @@
    "name": "디어",
    "what": "농기계",
    "time": "unknown",
-   "capB": 181,
+   "capB": 178,
    "epsForecast": 4.07,
    "eps": 3.89,
    "surprise": -4.42
@@ -975,7 +975,7 @@
    "name": "캐나다왕립은행",
    "what": "은행",
    "time": "unknown",
-   "capB": 262,
+   "capB": 260,
    "epsForecast": 2.94,
    "eps": 2.95,
    "surprise": 0.34
@@ -985,7 +985,7 @@
    "name": "TD은행",
    "what": "캐나다 은행",
    "time": "unknown",
-   "capB": 183,
+   "capB": 181,
    "epsForecast": 1.76,
    "eps": 1.74,
    "surprise": -1.14
@@ -1009,7 +1009,7 @@
    "name": "브로드컴",
    "what": "통신·AI 반도체",
    "time": "after",
-   "capB": 1514,
+   "capB": 1481,
    "epsForecast": 3.45,
    "eps": null,
    "surprise": null
@@ -1019,7 +1019,7 @@
    "name": "어도비",
    "what": "포토샵·디자인 SW",
    "time": "after",
-   "capB": 85,
+   "capB": 84,
    "epsForecast": 5.11,
    "eps": null,
    "surprise": null
@@ -1031,7 +1031,7 @@
    "name": "코스트코",
    "what": "창고형 할인점",
    "time": "after",
-   "capB": 490,
+   "capB": 486,
    "epsForecast": 4.9,
    "eps": null,
    "surprise": null
@@ -1043,7 +1043,7 @@
    "name": "오라클",
    "what": "데이터베이스·클라우드",
    "time": "after",
-   "capB": 295,
+   "capB": 287,
    "epsForecast": 1.56,
    "eps": null,
    "surprise": null
@@ -1055,7 +1055,7 @@
    "name": "마이크론",
    "what": "메모리 반도체",
    "time": "after",
-   "capB": 824,
+   "capB": 768,
    "epsForecast": 37.95,
    "eps": null,
    "surprise": null
@@ -1065,8 +1065,8 @@
    "name": "나이키",
    "what": "스포츠용품",
    "time": "after",
-   "capB": 52,
-   "epsForecast": 0.34,
+   "capB": 51,
+   "epsForecast": 0.36,
    "eps": null,
    "surprise": null
   },
@@ -1075,7 +1075,7 @@
    "name": "Accenture",
    "what": null,
    "time": "pre",
-   "capB": 172,
+   "capB": 166,
    "epsForecast": 3.9,
    "eps": null,
    "surprise": null
@@ -1087,8 +1087,8 @@
    "name": "웰스파고",
    "what": "은행",
    "time": "unknown",
-   "capB": 242,
-   "epsForecast": 1.88,
+   "capB": 240,
+   "epsForecast": 1.86,
    "eps": null,
    "surprise": null
   },
@@ -1097,7 +1097,7 @@
    "name": "씨티그룹",
    "what": "은행",
    "time": "unknown",
-   "capB": 193,
+   "capB": 191,
    "epsForecast": 2.39,
    "eps": null,
    "surprise": null
@@ -1109,8 +1109,8 @@
    "name": "JP모건",
    "what": "미국 최대 은행",
    "time": "pre",
-   "capB": 844,
-   "epsForecast": 5.94,
+   "capB": 836,
+   "epsForecast": 5.91,
    "eps": null,
    "surprise": null
   }
@@ -1121,8 +1121,8 @@
    "name": "뱅크오브아메리카",
    "what": "은행",
    "time": "pre",
-   "capB": 323,
-   "epsForecast": 1.13,
+   "capB": 321,
+   "epsForecast": 1.12,
    "eps": null,
    "surprise": null
   }
@@ -1133,7 +1133,7 @@
    "name": "스페이스X",
    "what": "로켓·위성 인터넷",
    "time": "unknown",
-   "capB": 1793,
+   "capB": 1741,
    "epsForecast": 0.31,
    "eps": null,
    "surprise": null
@@ -1143,8 +1143,30 @@
    "name": "넷플릭스",
    "what": "영상 스트리밍",
    "time": "unknown",
-   "capB": 238,
+   "capB": 242,
    "epsForecast": 0.67,
+   "eps": null,
+   "surprise": null
+  }
+ ],
+ "2027-01-20": [
+  {
+   "symbol": "JNJ",
+   "name": "존슨앤드존슨",
+   "what": "제약·의료기기",
+   "time": "unknown",
+   "capB": 645,
+   "epsForecast": 2.91,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "SCHW",
+   "name": "찰스 슈왑",
+   "what": "증권사",
+   "time": "unknown",
+   "capB": 157,
+   "epsForecast": 1.72,
    "eps": null,
    "surprise": null
   }
