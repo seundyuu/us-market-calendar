@@ -963,7 +963,7 @@
    "name": "세일즈포스",
    "what": "기업용 소프트웨어",
    "time": "unknown",
-   "capB": 143,
+   "capB": 146,
    "epsForecast": 2.41,
    "eps": 3.08,
    "surprise": 27.8
@@ -975,7 +975,7 @@
    "name": "캐나다왕립은행",
    "what": "은행",
    "time": "unknown",
-   "capB": 260,
+   "capB": 262,
    "epsForecast": 2.94,
    "eps": 2.95,
    "surprise": 0.34
@@ -985,22 +985,10 @@
    "name": "TD은행",
    "what": "캐나다 은행",
    "time": "unknown",
-   "capB": 181,
+   "capB": 184,
    "epsForecast": 1.76,
    "eps": 1.74,
    "surprise": -1.14
-  }
- ],
- "2026-12-08": [
-  {
-   "symbol": "BHP",
-   "name": "BHP",
-   "what": "광산",
-   "time": "unknown",
-   "capB": 193,
-   "epsForecast": null,
-   "eps": null,
-   "surprise": null
   }
  ],
  "2026-12-09": [
@@ -1009,9 +997,9 @@
    "name": "브로드컴",
    "what": "통신·AI 반도체",
    "time": "after",
-   "capB": 1481,
+   "capB": 1490,
    "epsForecast": 3.45,
-   "eps": null,
+   "eps": 1.61,
    "surprise": null
   },
   {
@@ -1019,9 +1007,9 @@
    "name": "어도비",
    "what": "포토샵·디자인 SW",
    "time": "after",
-   "capB": 84,
+   "capB": 86,
    "epsForecast": 5.11,
-   "eps": null,
+   "eps": 4.55,
    "surprise": null
   }
  ],
@@ -1031,7 +1019,7 @@
    "name": "코스트코",
    "what": "창고형 할인점",
    "time": "after",
-   "capB": 486,
+   "capB": 481,
    "epsForecast": 4.9,
    "eps": null,
    "surprise": null
@@ -1043,8 +1031,20 @@
    "name": "오라클",
    "what": "데이터베이스·클라우드",
    "time": "after",
-   "capB": 287,
+   "capB": 294,
    "epsForecast": 1.56,
+   "eps": null,
+   "surprise": null
+  }
+ ],
+ "2026-12-15": [
+  {
+   "symbol": "BHP",
+   "name": "BHP",
+   "what": "광산",
+   "time": "unknown",
+   "capB": 192,
+   "epsForecast": null,
    "eps": null,
    "surprise": null
   }
@@ -1055,7 +1055,7 @@
    "name": "마이크론",
    "what": "메모리 반도체",
    "time": "after",
-   "capB": 768,
+   "capB": 753,
    "epsForecast": 37.95,
    "eps": null,
    "surprise": null
@@ -1075,7 +1075,7 @@
    "name": "Accenture",
    "what": null,
    "time": "pre",
-   "capB": 166,
+   "capB": 169,
    "epsForecast": 3.9,
    "eps": null,
    "surprise": null
@@ -1087,18 +1087,8 @@
    "name": "웰스파고",
    "what": "은행",
    "time": "unknown",
-   "capB": 240,
+   "capB": 238,
    "epsForecast": 1.86,
-   "eps": null,
-   "surprise": null
-  },
-  {
-   "symbol": "C",
-   "name": "씨티그룹",
-   "what": "은행",
-   "time": "unknown",
-   "capB": 191,
-   "epsForecast": 2.39,
    "eps": null,
    "surprise": null
   }
@@ -1109,8 +1099,18 @@
    "name": "JP모건",
    "what": "미국 최대 은행",
    "time": "pre",
-   "capB": 836,
+   "capB": 827,
    "epsForecast": 5.91,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "C",
+   "name": "씨티그룹",
+   "what": "은행",
+   "time": "pre",
+   "capB": 188,
+   "epsForecast": 2.39,
    "eps": null,
    "surprise": null
   }
@@ -1133,7 +1133,7 @@
    "name": "스페이스X",
    "what": "로켓·위성 인터넷",
    "time": "unknown",
-   "capB": 1741,
+   "capB": 1835,
    "epsForecast": 0.31,
    "eps": null,
    "surprise": null
@@ -1143,7 +1143,7 @@
    "name": "넷플릭스",
    "what": "영상 스트리밍",
    "time": "unknown",
-   "capB": 242,
+   "capB": 244,
    "epsForecast": 0.67,
    "eps": null,
    "surprise": null
@@ -1165,8 +1165,50 @@
    "name": "찰스 슈왑",
    "what": "증권사",
    "time": "unknown",
-   "capB": 157,
-   "epsForecast": 1.72,
+   "capB": 163,
+   "epsForecast": 1.71,
+   "eps": null,
+   "surprise": null
+  }
+ ],
+ "2027-01-21": [
+  {
+   "symbol": "TSM",
+   "name": "TSMC",
+   "what": "반도체 위탁생산",
+   "time": "unknown",
+   "capB": 1751,
+   "epsForecast": 5.17,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "MS",
+   "name": "모건스탠리",
+   "what": "투자은행",
+   "time": "unknown",
+   "capB": 264,
+   "epsForecast": 2.91,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "GS",
+   "name": "골드만삭스",
+   "what": "투자은행",
+   "time": "unknown",
+   "capB": 233,
+   "epsForecast": 15.38,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "BLK",
+   "name": "블랙록",
+   "what": "자산운용",
+   "time": "unknown",
+   "capB": 175,
+   "epsForecast": 15.49,
    "eps": null,
    "surprise": null
   }
