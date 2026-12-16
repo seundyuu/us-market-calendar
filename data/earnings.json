@@ -1143,7 +1143,7 @@
    "name": "존슨앤드존슨",
    "what": "제약·의료기기",
    "time": "unknown",
-   "capB": 622,
+   "capB": 625,
    "epsForecast": 2.65,
    "eps": null,
    "surprise": null
@@ -1153,7 +1153,7 @@
    "name": "찰스 슈왑",
    "what": "증권사",
    "time": "unknown",
-   "capB": 156,
+   "capB": 157,
    "epsForecast": 1.71,
    "eps": null,
    "surprise": null
@@ -1269,6 +1269,118 @@
    "time": "unknown",
    "capB": 168,
    "epsForecast": 0.6,
+   "eps": null,
+   "surprise": null
+  }
+ ],
+ "2027-01-27": [
+  {
+   "symbol": "MSFT",
+   "name": "마이크로소프트",
+   "what": "윈도·클라우드",
+   "time": "unknown",
+   "capB": 3180,
+   "epsForecast": 4.86,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "META",
+   "name": "메타",
+   "what": "페이스북·인스타그램",
+   "time": "unknown",
+   "capB": 1685,
+   "epsForecast": 8.12,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "TSLA",
+   "name": "테슬라",
+   "what": "전기차",
+   "time": "unknown",
+   "capB": 1433,
+   "epsForecast": 0.24,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "ASML",
+   "name": "ASML",
+   "what": "반도체 장비",
+   "time": "unknown",
+   "capB": 490,
+   "epsForecast": 16.98,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "SBUX",
+   "name": "스타벅스",
+   "what": "커피",
+   "time": "unknown",
+   "capB": 119,
+   "epsForecast": 0.75,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "IBM",
+   "name": "IBM",
+   "what": "IT 서비스",
+   "time": "unknown",
+   "capB": 256,
+   "epsForecast": 4.63,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "LRCX",
+   "name": "램리서치",
+   "what": "반도체 장비",
+   "time": "unknown",
+   "capB": 218,
+   "epsForecast": 2.34,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "GEV",
+   "name": "GE 버노바",
+   "what": "발전 설비",
+   "time": "unknown",
+   "capB": 186,
+   "epsForecast": 6.93,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "APH",
+   "name": "암페놀",
+   "what": "전자 커넥터",
+   "time": "unknown",
+   "capB": 180,
+   "epsForecast": 0.82,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "DHR",
+   "name": "다나허",
+   "what": "생명과학 장비",
+   "time": "unknown",
+   "capB": 157,
+   "epsForecast": 2.49,
+   "eps": null,
+   "surprise": null
+  },
+  {
+   "symbol": "T",
+   "name": "AT&T",
+   "what": null,
+   "time": "pre",
+   "capB": 152,
+   "epsForecast": 0.53,
    "eps": null,
    "surprise": null
   }
